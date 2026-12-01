@@ -7,6 +7,10 @@
     "type": "git",
     "url": "https://github.com/TheKhanj/coc-hare.git"
   },
+  "homepage": "https://github.com/TheKhanj/coc-hare#readme",
+  "bugs": {
+    "url": "https://github.com/TheKhanj/coc-hare/issues"
+  },
   "keywords": [
     "coc.nvim",
     "coc-extension",
@@ -29,12 +33,13 @@
     "prepare": "npm run build",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
-  "devDependencies": {
-    "@types/node": "^14.18.63",
-    "esbuild": "^0.28.2",
-    "typescript": "^7"
+  "peerDependencies": {
+    "coc.nvim": "^0.0.82"
   },
-  "dependencies": {
-    "coc.nvim": "^0.0.83-next.9"
+  "devDependencies": {
+    "@types/node": "^12",
+    "coc.nvim": "^0.0.82",
+    "esbuild": "^0.28",
+    "typescript": "^4"
   }
 }
