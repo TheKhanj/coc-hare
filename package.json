@@ -1,0 +1,40 @@
+{
+  "name": "coc-hare",
+  "version": "0.1.0",
+  "description": "Hare language support for coc.nvim",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TheKhanj/coc-hare.git"
+  },
+  "keywords": [
+    "coc.nvim",
+    "coc-extension",
+    "hare",
+    "language-server",
+    "lsp"
+  ],
+  "main": "lib/index.js",
+  "files": [
+    "lib"
+  ],
+  "engines": {
+    "coc": "^0.0.82"
+  },
+  "activationEvents": [
+    "onLanguage:hare"
+  ],
+  "scripts": {
+    "build": "node esbuild.mjs",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^14.18.63",
+    "esbuild": "^0.28.2",
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "coc.nvim": "^0.0.83-next.9"
+  }
+}
